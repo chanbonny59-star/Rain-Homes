@@ -1,9 +1,9 @@
 name: RainHomes
-version: 1.0.0
+version: 1.1.0
 main: pl.rain.homes.RainHomes
 api-version: '1.21'
 author: Rain
-description: Homes GUI for Paper 1.21+
+description: Fancy homes GUI for Paper 1.21.6+
 commands:
   home:
     description: Otwiera menu domow
