@@ -1,0 +1,20 @@
+settings:
+  max-homes: 5
+  teleport-delay-seconds: 5
+  cancel-teleport-on-move: true
+  cancel-teleport-on-damage: true
+messages:
+  prefix: "&8[&aHomes&8] "
+  created: "&aUtworzono dom &e%home%&a."
+  teleport-start: "&aTeleportacja do &e%home% &aza 5 sekund. Nie ruszaj sie!"
+  teleport-done: "&aTeleportowano do &e%home%&a."
+  teleport-cancelled: "&cTeleportacja anulowana."
+  deleted: "&cUsunieto dom &e%home%&c."
+  renamed: "&aZmieniono nazwe domu na &e%home%&a."
+  icon-changed: "&aZmieniono ikone domu."
+  limit: "&cMasz juz maksymalna liczbe domow (&e%limit%&c)."
+  no-homes: "&eNie masz jeszcze domow. Kliknij lozko, aby dodac pierwszy!"
+  invalid-name: "&cNieprawidlowa nazwa. Maksymalnie 24 znaki."
+  invalid-item: "&cNie znam takiego bloku/przedmiotu. Podaj np. DIAMOND_BLOCK."
+  prompt-rename: "&eWpisz nowa nazwe domu na czacie. Wpisz &ccancel &eaby anulowac."
+  prompt-icon: "&eWpisz material dla ikony (np. DIAMOND, GRASS_BLOCK). Wpisz &ccancel &eaby anulowac."
