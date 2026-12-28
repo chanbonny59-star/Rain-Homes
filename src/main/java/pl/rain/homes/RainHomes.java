@@ -263,8 +263,13 @@ public final class RainHomes extends JavaPlugin implements Listener {
     @EventHandler
     public void onVirtualSign(UncheckedSignChangeEvent event) {
         Player player = event.getPlayer();
-        PendingRename pending = pendingRenames.remove(player.getUniqueId());
+        PendingRename pending = pendingRenames.get(player.getUniqueId());
         if (pending == null) return;
+        Location expected = pending.fakeSign();
+        var edited = event.getEditedBlockPosition();
+        if (edited.blockX() != expected.getBlockX() || edited.blockY() != expected.getBlockY()
+                || edited.blockZ() != expected.getBlockZ()) return;
+        pendingRenames.remove(player.getUniqueId());
         event.setCancelled(true);
         String raw = event.lines().stream()
                 .map(PlainTextComponentSerializer.plainText()::serialize)
