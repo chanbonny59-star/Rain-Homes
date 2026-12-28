@@ -1,0 +1,19 @@
+name: RainHomes
+version: 1.0.0
+main: pl.rain.homes.RainHomes
+api-version: '1.21'
+author: Rain
+description: Homes GUI for Paper 1.21+
+commands:
+  home:
+    description: Otwiera menu domow
+    usage: /home
+    permission: rainhomes.use
+  homes:
+    description: Otwiera menu domow
+    usage: /homes
+    permission: rainhomes.use
+permissions:
+  rainhomes.use:
+    description: Pozwala korzystac z systemu domow
+    default: true
