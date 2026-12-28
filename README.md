@@ -1,30 +1,37 @@
-# Rain-Homes
+# Rain-Homes 1.1.0
 
-Plugin GUI domow dla Paper 1.21+ (Java 21).
+Fancy GUI system domow dla Paper 1.21.6+ i Java 21.
 
 ## Funkcje
-- `/home` lub `/homes` otwiera menu 45-slotowe w stylu pokazanej grafiki.
-- Maksymalnie 5 domow na gracza (limit mozna zmienic w config.yml).
-- Lewy klik wolnego lozka tworzy dom w aktualnym miejscu; lewy klik zapisanego domu rozpoczyna teleportacje.
-- Teleportacja trwa 5 sekund. Ruch lub otrzymanie obrazen anuluje teleportacje.
-- Prawy klik zapisanego domu otwiera menu edycji: zmiana nazwy, usuniecie, zmiana ikony.
-- Nazwe i ikone ustawia sie przez czat; ikona przyjmuje dowolny material Minecrafta, np. DIAMOND_BLOCK.
-- Domy sa zapisywane w plugins/RainHomes/homes.yml.
+- `/home` lub `/homes` otwiera dopracowane menu 45-slotowe.
+- Pięć niezależnych slotów. Kliknięcie łóżka nr 5 tworzy dom w slocie nr 5 — sloty nie przesuwają się i nie są zapełniane po kolei.
+- Lewy klik pustego slotu zapisuje aktualną pozycję; lewy klik zajętego slotu rozpoczyna teleportację.
+- Teleportacja trwa 5 sekund i anuluje się po ruchu lub otrzymaniu obrażeń.
+- Prawy klik domu otwiera panel edycji.
+- Zmiana nazwy otwiera natywny edytor tabliczki Minecrafta (sign editor).
+- Zmiana ikony otwiera katalog wszystkich materiałów-itemów Minecrafta, z paginacją.
+- Zmiana ikony, nazwy i lokalizacja domu są zapisywane po restarcie.
+- Dane: `plugins/RainHomes/homes.yml`.
+
+## Wymagania
+- Paper 1.21.6 lub nowszy
+- Java 21
+- Maven 3.9+
+
+Edytor wirtualnej tabliczki używa Paper API `openVirtualSign` i `UncheckedSignChangeEvent`, dlatego wymagany jest Paper 1.21.6+.
 
 ## Budowanie
-Wymagane: Java 21 i Maven 3.9+.
-
 ```bash
 mvn clean package
 ```
-
-Gotowy plik: `target/rain-homes-1.0.0.jar`.
+JAR: `target/rain-homes-1.1.0.jar`.
 
 ## Instalacja
-Skopiuj JAR do folderu `plugins/` serwera Paper 1.21+ i uruchom ponownie serwer.
+Skopiuj JAR do folderu `plugins/` serwera Paper i uruchom ponownie serwer.
 
-## Komendy i uprawnienia
-- `/home`, `/homes` — otwiera menu.
-- `rainhomes.use` — domyslnie dla wszystkich graczy.
+## Komendy
+- `/home` — otwiera menu.
+- `/homes` — alias menu.
+- Uprawnienie: `rainhomes.use` (domyślnie każdy gracz).
 
-Konfiguracja znajduje sie w `plugins/RainHomes/config.yml`.
+Ustawienia zmienisz w `plugins/RainHomes/config.yml`.
