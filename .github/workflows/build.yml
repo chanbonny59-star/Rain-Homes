@@ -19,5 +19,5 @@ jobs:
       - name: Upload plugin JAR
         uses: actions/upload-artifact@v4
         with:
-          name: RainHomes
-          path: target/rain-homes-1.0.0.jar
+          name: RainHomes-1.1.0
+          path: target/rain-homes-1.1.0.jar
